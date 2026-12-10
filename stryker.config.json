@@ -1,7 +1,7 @@
 {
   "testRunner": "jasmine",
   "jasmineConfigFile": "jasmine.json",
-  "mutate": ["p1s2_busqueda_avanzada.spec.js"],
+  "mutate": ["p1s1_framework_hibrido.spec.js", "p1s2_busqueda_avanzada.spec.js"],
   "reporters": ["clear-text", "json"],
   "coverageAnalysis": "off",
   "tempDirName": ".stryker-tmp"

@@ -22,6 +22,7 @@ function procesarPedido(items, notificar) {                            // calcul
   notificar(`Total a pagar: ${total}`);                                // dependencia externa (correo, SMS…)
   return total;                                                        // devuelve el total
 }
+// Stryker disable all : desde aquí es el framework y sus pruebas; Stryker solo muta el checkout de arriba
 
 // ---------------- 1. Espía personalizado ----------------
 function espia(implementacion = () => undefined) {                     // crea un doble de prueba
@@ -145,6 +146,9 @@ describe('Framework híbrido · pruebas generadas por tipo', () => {
       const t = totalPedido(p, envios[i], cupones[i]);
       expect(Math.round(t * 100) / 100).toBe(t);                       // redondear otra vez no cambia nada
     });
+  });
+  it('sin indicar envío ni cupón se usa envío estándar y ningún cupón', () => {
+    expect(totalPedido([{ precio: 50, cantidad: 1 }])).toBe(60.5); // 57,50 con IVA + 3 de envío estándar
   });
   it('propiedad: un cupón nunca hace que el total sea mayor que sin cupón', () => {
     const envios = generar('envio'); const cupones = generar('cupon');
