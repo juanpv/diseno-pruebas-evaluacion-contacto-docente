@@ -18,6 +18,7 @@
     const total = Math.round(((subtotal - descuento) * (1 + IVA) + costoEnvio) * 100) / 100;
     return { total, mensaje };
   }
+  // Stryker disable all : desde aquí es la conexión con la página; la prueban Selenium IDE y WebDriver, no Jasmine
   if (typeof module !== 'undefined') module.exports = { calcular }; // para Jasmine (Node)
   if (typeof document === 'undefined') return;                // en Node no hay página
   document.getElementById('calcular').addEventListener('click', () => {
