@@ -1,0 +1,872 @@
+{
+  "id": "5a7c8723-ecce-438e-8a21-0eb0d63790f9",
+  "version": "2.0",
+  "name": "Checkout_Evaluacion",
+  "url": "http://127.0.0.1:8000/web/checkout.html",
+  "tests": [{
+    "id": "1965162a-dce9-4e1e-bdb7-3f2ded945168",
+    "name": "CP1 estandar sin cupon",
+    "commands": [{
+      "id": "a6a39c61-f81f-46a9-9657-7c20b9cbdf95",
+      "comment": "",
+      "command": "open",
+      "target": "/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "61c4d41b-4951-49ed-98d8-a2ce20369194",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "95c9d597-6de2-4a24-95c8-f4ee51d1aba7",
+      "comment": "",
+      "command": "click",
+      "target": "css=body",
+      "targets": [
+        ["css=body", "css:finder"],
+        ["xpath=//body", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "99046bce-3b10-4622-a752-157f54b1c9d5",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1a6eff78-e9a7-4045-b56b-4f794b8dfb90",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0dec1f32-dfea-45a7-86d1-5ac18c30e634",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3781e46c-f4a6-4ae6-b1fc-7281801d7600",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Express (USD 8)"
+    }, {
+      "id": "660be821-0170-46be-a5dd-2cddb29af09c",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(2)",
+      "targets": [
+        ["css=#envio > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='express']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Express (USD 8)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "58facc4e-2c30-44b1-87d2-58efad8f2fb4",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b267f54b-61da-4784-bd4a-c05eac339f6c",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Estándar (USD 3)"
+    }, {
+      "id": "df43fec2-8f1f-4273-8fee-584dddfbf492",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(1)",
+      "targets": [
+        ["css=#envio > option:nth-child(1)", "css:finder"],
+        ["xpath=//option[@value='estandar']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option", "xpath:idRelative"],
+        ["xpath=//option", "xpath:position"],
+        ["xpath=//option[contains(.,'Estándar (USD 3)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "811f983b-a4ec-4dd2-b093-ec9235919b9b",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7fd079c-c022-458d-8b88-99cd786e84f3",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=10 % de descuento"
+    }, {
+      "id": "a5501d97-a4d8-47e4-bf86-f03dce9f2e2e",
+      "comment": "",
+      "command": "click",
+      "target": "css=#cupon > option:nth-child(2)",
+      "targets": [
+        ["css=#cupon > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='porcentaje']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option[2]", "xpath:idRelative"],
+        ["xpath=//select[2]/option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'10 % de descuento')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "978ee905-d6c2-480e-bea8-1990a5fffba4",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ea0fa92-10c5-40a6-b5c6-8c979fa8dcfa",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=Sin cupón"
+    }, {
+      "id": "6afffe37-0304-4d72-8ad3-58631cf49539",
+      "comment": "",
+      "command": "click",
+      "target": "css=#cupon > option:nth-child(1)",
+      "targets": [
+        ["css=#cupon > option:nth-child(1)", "css:finder"],
+        ["xpath=//option[@value='ninguno']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option", "xpath:idRelative"],
+        ["xpath=//select[2]/option", "xpath:position"],
+        ["xpath=//option[contains(.,'Sin cupón')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ba996c3d-950e-493a-9455-e474a7ec1f8a",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7b6b30b2-2887-4c5e-876e-51539ab93420",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "60.50"
+    }]
+  }, {
+    "id": "74e6dae1-b3c0-4072-a4aa-a93aebc8ac88",
+    "name": "CP2 express porcentaje",
+    "commands": [{
+      "id": "b311360c-b4d1-4dd9-b6af-734daf662dde",
+      "comment": "",
+      "command": "open",
+      "target": "http://127.0.0.1:8000/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0a36a796-a844-4468-a924-e7f791ff6b3e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "39192952-244a-4134-854e-61196148cbdb",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "26ef574e-9b35-439e-8563-3cbccf497282",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "543ae93c-d969-42e7-948b-244df58d2366",
+      "comment": "",
+      "command": "click",
+      "target": "css=body",
+      "targets": [
+        ["css=body", "css:finder"],
+        ["xpath=//body", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "008855d1-aba1-48f9-978f-79eb15a91031",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4c103dda-31a9-4586-af24-e6f7da307147",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Express (USD 8)"
+    }, {
+      "id": "6faf8270-8cc9-4f74-adcc-4e811cf0e2b4",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(2)",
+      "targets": [
+        ["css=#envio > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='express']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Express (USD 8)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d7c34bd-18df-4c55-a36a-c3756c9fa123",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "721b1c5a-e056-4a0c-b295-686f1bcf7b70",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=10 % de descuento"
+    }, {
+      "id": "440e1e24-235f-4c53-a419-c716aa88e20e",
+      "comment": "",
+      "command": "click",
+      "target": "css=#cupon > option:nth-child(2)",
+      "targets": [
+        ["css=#cupon > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='porcentaje']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option[2]", "xpath:idRelative"],
+        ["xpath=//select[2]/option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'10 % de descuento')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "cb3b185e-f45a-49ba-8202-bf447d38ce19",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5e0b86f5-1f57-4c09-8a09-6095dc1171be",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "59.75"
+    }]
+  }, {
+    "id": "b8dfd8bc-8792-4300-bb7e-c7a6bb23ad09",
+    "name": "CP3 retiro fijo",
+    "commands": [{
+      "id": "6fc04332-6c01-4e2d-bca7-6e24aeccd50e",
+      "comment": "",
+      "command": "open",
+      "target": "http://127.0.0.1:8000/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b0c1c331-6e56-4936-a96c-e85f8b9092f5",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "acd9a393-bb5b-43c7-a8e6-c9efdf3661a9",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "72ea92cf-8126-4de8-b43a-a4a24e71145c",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c8032513-ef9c-470e-afc6-1652205e7633",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6f328f4a-0608-4b67-a584-f380021bb6dd",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Retiro en tienda (USD 0)"
+    }, {
+      "id": "366ecefd-1b47-46e9-941d-1b7988c6f27f",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(3)",
+      "targets": [
+        ["css=#envio > option:nth-child(3)", "css:finder"],
+        ["xpath=//option[@value='retiro']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[3]", "xpath:idRelative"],
+        ["xpath=//option[3]", "xpath:position"],
+        ["xpath=//option[contains(.,'Retiro en tienda (USD 0)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d5b9b1c8-aa2c-4696-beb8-0051ae059fba",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c96f18c1-0c5b-4615-98cc-d02ba4aec05c",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=USD 7 de descuento"
+    }, {
+      "id": "6953cc9c-8767-488d-af10-e7bbe12b0f01",
+      "comment": "",
+      "command": "click",
+      "target": "css=#cupon > option:nth-child(3)",
+      "targets": [
+        ["css=#cupon > option:nth-child(3)", "css:finder"],
+        ["xpath=//option[@value='fijo']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option[3]", "xpath:idRelative"],
+        ["xpath=//select[2]/option[3]", "xpath:position"],
+        ["xpath=//option[contains(.,'USD 7 de descuento')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "64584f0d-7de8-436c-a524-3d123881a6c0",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "37503e22-fc63-41a6-be21-21a82036dece",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "49.45"
+    }]
+  }, {
+    "id": "b61da521-ba24-4151-8db5-a89d21e37507",
+    "name": "CP4 express envio gratis",
+    "commands": [{
+      "id": "b9b02837-23c3-4b25-b498-16622bc40d8b",
+      "comment": "",
+      "command": "open",
+      "target": "http://127.0.0.1:8000/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "aa604ab2-31ba-46c8-9e3e-6c9d852c899c",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4ca0e0b9-f93b-4cf7-99ab-4ef7c64d8fb1",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2b0284eb-4b90-409f-beb1-a71e8efb84de",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "053c7dfd-597c-4cf6-83ba-4348c4f90d41",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bd020017-b283-4063-9014-16f1090cacec",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Express (USD 8)"
+    }, {
+      "id": "2729d360-3b66-4541-9ec8-909e39806667",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(2)",
+      "targets": [
+        ["css=#envio > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='express']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Express (USD 8)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "cebe3811-0bac-4067-9858-2ed3d8f8ee3d",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "63989946-6674-4b15-bf86-57510b35214e",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=Envío gratis"
+    }, {
+      "id": "33611d63-ec24-4cd1-bccc-6caa7df15543",
+      "comment": "",
+      "command": "click",
+      "target": "css=option:nth-child(4)",
+      "targets": [
+        ["css=option:nth-child(4)", "css:finder"],
+        ["xpath=//option[@value='envio_gratis']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option[4]", "xpath:idRelative"],
+        ["xpath=//option[4]", "xpath:position"],
+        ["xpath=//option[contains(.,'Envío gratis')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b0d50dc2-6feb-4f16-92dd-657851a9f8cf",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9a45a277-74a5-4f0d-b59b-e3d7bdd41035",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "57.50"
+    }]
+  }, {
+    "id": "ea002d32-bd8a-4cfd-9ad0-97ea9ab641e6",
+    "name": "CP5 retiro envio gratis",
+    "commands": [{
+      "id": "fcbf23fa-817c-462d-b774-27058fd8977d",
+      "comment": "",
+      "command": "open",
+      "target": "http://127.0.0.1:8000/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "17a46f9e-f1d6-4193-8153-44a991b1b325",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ed2cb0a4-b68b-4817-beb7-077768b2dea2",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ac745a9d-0bb8-413c-898a-2e294583f168",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "278c15c8-e30a-4130-89e4-c35c9127dc39",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e1d58fc3-4269-43fd-94e6-e7a3508f7c61",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Retiro en tienda (USD 0)"
+    }, {
+      "id": "5cda2c50-63d8-4522-a070-a3f07fa35a40",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(3)",
+      "targets": [
+        ["css=#envio > option:nth-child(3)", "css:finder"],
+        ["xpath=//option[@value='retiro']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[3]", "xpath:idRelative"],
+        ["xpath=//option[3]", "xpath:position"],
+        ["xpath=//option[contains(.,'Retiro en tienda (USD 0)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "16684b36-650e-4528-87a2-e7bcc3e6eeca",
+      "comment": "",
+      "command": "click",
+      "target": "id=cupon",
+      "targets": [
+        ["id=cupon", "id"],
+        ["css=#cupon", "css:finder"],
+        ["xpath=//select[@id='cupon']", "xpath:attributes"],
+        ["xpath=//select[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e7ad8719-7f4b-4a3f-887c-bf4d33fe26cb",
+      "comment": "",
+      "command": "select",
+      "target": "id=cupon",
+      "targets": [],
+      "value": "label=Envío gratis"
+    }, {
+      "id": "622b6dd4-2142-4b05-886e-6ea8f157548e",
+      "comment": "",
+      "command": "click",
+      "target": "css=option:nth-child(4)",
+      "targets": [
+        ["css=option:nth-child(4)", "css:finder"],
+        ["xpath=//option[@value='envio_gratis']", "xpath:attributes"],
+        ["xpath=//select[@id='cupon']/option[4]", "xpath:idRelative"],
+        ["xpath=//option[4]", "xpath:position"],
+        ["xpath=//option[contains(.,'Envío gratis')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7d232c3d-8125-4fbe-85ea-a57740a13e49",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "77967e9a-c4bd-46d0-a4dd-aa8496b0544e",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "57.50"
+    }, {
+      "id": "e94f33c5-7cac-41d0-ab3d-4029688c245e",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=mensaje",
+      "targets": [],
+      "value": "Cupón no aplicable"
+    }]
+  }, {
+    "id": "f3bb4fc9-f646-4f6e-8d31-33d8629e8cc7",
+    "name": "CP6 cantidad invalida",
+    "commands": [{
+      "id": "8e41a517-410b-4dd2-ad33-1628359573ba",
+      "comment": "",
+      "command": "open",
+      "target": "http://127.0.0.1:8000/web/checkout.html",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "27ce4ab0-379b-49ba-8af0-29b02cce79c8",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1034x618",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "41ed5e12-f2dc-4edb-b64d-8a6700097bbb",
+      "comment": "",
+      "command": "click",
+      "target": "id=precio",
+      "targets": [
+        ["id=precio", "id"],
+        ["css=#precio", "css:finder"],
+        ["xpath=//input[@id='precio']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "59a68d95-ac86-4d86-83ab-588540df0145",
+      "comment": "",
+      "command": "click",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "33f7f191-61d8-4553-8eae-77256d69b0f4",
+      "comment": "",
+      "command": "type",
+      "target": "id=cantidad",
+      "targets": [
+        ["id=cantidad", "id"],
+        ["css=#cantidad", "css:finder"],
+        ["xpath=//input[@id='cantidad']", "xpath:attributes"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "0"
+    }, {
+      "id": "bde3f16f-dd69-4036-954b-00052f98c8dc",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ccf8b1d9-3da6-4fcc-a61d-dc2f67936df8",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(1)",
+      "targets": [
+        ["css=#envio > option:nth-child(1)", "css:finder"],
+        ["xpath=//option[@value='estandar']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option", "xpath:idRelative"],
+        ["xpath=//option", "xpath:position"],
+        ["xpath=//option[contains(.,'Estándar (USD 3)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab8614f0-6d35-4e1e-8fe2-d6f649d59ae0",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e68931df-8483-45f6-a1ba-364cdb9035d4",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Express (USD 8)"
+    }, {
+      "id": "e17434d3-e699-4f29-a1cc-c5721725f93f",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(2)",
+      "targets": [
+        ["css=#envio > option:nth-child(2)", "css:finder"],
+        ["xpath=//option[@value='express']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option[2]", "xpath:idRelative"],
+        ["xpath=//option[2]", "xpath:position"],
+        ["xpath=//option[contains(.,'Express (USD 8)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "882071bc-3448-45cb-b1a9-60da0b5b6ae4",
+      "comment": "",
+      "command": "click",
+      "target": "id=envio",
+      "targets": [
+        ["id=envio", "id"],
+        ["css=#envio", "css:finder"],
+        ["xpath=//select[@id='envio']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e142cc52-236d-48be-ba9a-21a4188b316b",
+      "comment": "",
+      "command": "select",
+      "target": "id=envio",
+      "targets": [],
+      "value": "label=Estándar (USD 3)"
+    }, {
+      "id": "e35592f0-a62a-4714-a3e8-15e23c3f8976",
+      "comment": "",
+      "command": "click",
+      "target": "css=#envio > option:nth-child(1)",
+      "targets": [
+        ["css=#envio > option:nth-child(1)", "css:finder"],
+        ["xpath=//option[@value='estandar']", "xpath:attributes"],
+        ["xpath=//select[@id='envio']/option", "xpath:idRelative"],
+        ["xpath=//option", "xpath:position"],
+        ["xpath=//option[contains(.,'Estándar (USD 3)')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6afdaedc-c1bb-4368-9132-17ed42d7d6dd",
+      "comment": "",
+      "command": "click",
+      "target": "id=calcular",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7f577634-4ca5-4f4e-b881-9c0e5198a425",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=total",
+      "targets": [],
+      "value": "—"
+    }, {
+      "id": "b8ce0512-3fc5-48ae-96d0-23655200369b",
+      "comment": "",
+      "command": "assertText",
+      "target": "id=mensaje",
+      "targets": [],
+      "value": "Datos inválidos"
+    }]
+  }],
+  "suites": [{
+    "id": "5cfbbd0f-52ca-4643-87d1-2f6bc3b2e50d",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["1965162a-dce9-4e1e-bdb7-3f2ded945168", "74e6dae1-b3c0-4072-a4aa-a93aebc8ac88", "b8dfd8bc-8792-4300-bb7e-c7a6bb23ad09", "b61da521-ba24-4151-8db5-a89d21e37507", "ea002d32-bd8a-4cfd-9ad0-97ea9ab641e6", "f3bb4fc9-f646-4f6e-8d31-33d8629e8cc7"]
+  }],
+  "urls": ["http://127.0.0.1:8000/", "http://127.0.0.1:8000/web/checkout.html"],
+  "plugins": []
+}
