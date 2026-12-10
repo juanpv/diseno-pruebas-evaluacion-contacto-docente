@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Tienda · Checkout</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 420px; margin: 40px auto; }
+    label { display: block; margin: 12px 0 4px; }
+    input, select, button { font-size: 16px; padding: 6px; width: 100%; box-sizing: border-box; }
+    button { margin-top: 18px; background: #1f6feb; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+    #resultado { margin-top: 20px; font-size: 20px; }
+    #mensaje { color: #b42318; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>Checkout</h1>
+  <label for="precio">Precio unitario (USD)</label>
+  <input id="precio" type="number" value="50" step="0.01">
+  <label for="cantidad">Cantidad</label>
+  <input id="cantidad" type="number" value="1">
+  <label for="envio">Envío</label>
+  <select id="envio">
+    <option value="estandar">Estándar (USD 3)</option>
+    <option value="express">Express (USD 8)</option>
+    <option value="retiro">Retiro en tienda (USD 0)</option>
+  </select>
+  <label for="cupon">Cupón</label>
+  <select id="cupon">
+    <option value="ninguno">Sin cupón</option>
+    <option value="porcentaje">10 % de descuento</option>
+    <option value="fijo">USD 7 de descuento</option>
+    <option value="envio_gratis">Envío gratis</option>
+  </select>
+  <button id="calcular">Calcular total</button>
+  <p id="resultado">Total: USD <span id="total">—</span></p>
+  <p id="mensaje"></p>
+  <script src="checkout.js"></script>
+</body>
+</html>
