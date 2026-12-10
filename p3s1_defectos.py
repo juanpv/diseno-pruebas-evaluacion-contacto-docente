@@ -2,10 +2,13 @@
 # Siembra defectos en la página (una versión por defecto), publica cada versión en un puerto propio y ejecuta
 # los mismos 6 casos con Selenium IDE (archivo .side), Jasmine y Selenium WebDriver. También simula un cambio de
 # interfaz (sin defecto) para ver qué pruebas se rompen y cuánto mantenimiento piden.
-# Ejecutar: python p3s1_defectos.py   (requiere Chrome; SIDE_RUNNER indica cómo ejecutar selenium-side-runner)
+# Ejecutar: python p3s1_defectos.py   (requiere Chrome)
+# selenium-side-runner no funciona si la ruta del proyecto tiene espacios (inicia Jest con una ruta sin comillas).
+# En ese caso se instala aparte (npm i selenium-side-runner en una carpeta sin espacios) y se indica con SIDE_RUNNER_DIR.
 import glob
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -18,7 +21,7 @@ import p3s1_webdriver
 
 sys.stdout.reconfigure(encoding="utf-8")
 SIDE = "p3s1_selenium_ide.side"                     # proyecto grabado en Selenium IDE (Firefox)
-SIDE_RUNNER = os.environ.get("SIDE_RUNNER", "npx selenium-side-runner")  # runner oficial de Selenium IDE
+SIDE_RUNNER_DIR = os.environ.get("SIDE_RUNNER_DIR")  # carpeta sin espacios donde está instalado el runner oficial
 
 # Defectos sembrados: (id, descripción, archivo, texto original, texto con el defecto)
 MUTANTES = [
@@ -74,16 +77,28 @@ def con_webdriver(url, driver):
 def con_selenium_ide(url):
     if not os.path.exists(SIDE):
         return None
-    with tempfile.TemporaryDirectory() as salida:
-        subprocess.run(f'{SIDE_RUNNER} -c "browserName=chrome goog:chromeOptions.args=[headless=new]" '
-                       f'--base-url {url} -o "{salida}" "{os.path.abspath(SIDE)}"',
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as salida:
+        runner = (f'node "{os.path.join(SIDE_RUNNER_DIR, "node_modules", "selenium-side-runner", "dist", "bin.js")}"'
+                  if SIDE_RUNNER_DIR else "npx selenium-side-runner")
+        subprocess.run(f'{runner} -c "browserName=chrome goog:chromeOptions.args=[headless=new]" '
+                       f'--base-url {url} -o "{salida}" "{os.path.abspath(SIDE)}"', cwd=SIDE_RUNNER_DIR or ".",
                        shell=True, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        archivo = glob.glob(os.path.join(salida, "*.json"))
-        if not archivo:
+        datos = None
+        for _ in range(240):                        # Jest escribe el JSON después de que el runner termina
+            try:
+                datos = json.load(open(glob.glob(os.path.join(salida, "*.json"))[0], encoding="utf-8"))
+                break
+            except (IndexError, ValueError, OSError):
+                time.sleep(0.5)
+        if datos is None:
             raise RuntimeError("selenium-side-runner no generó resultados")
-        datos = json.load(open(archivo[0], encoding="utf-8"))
     return {a["title"].replace("Running test ", ""): a["status"] == "passed"
             for s in datos["testResults"] for a in s["assertionResults"]}
+
+
+def normalizar(resultados):
+    """Usa solo el código del caso (CP1…CP6) para comparar herramientas aunque el nombre varíe un poco."""
+    return {re.search(r"CP\d+", nombre, re.I).group(0).upper(): ok for nombre, ok in resultados.items()}
 
 
 def probar(nombre, cambios, puerto, driver):
@@ -102,7 +117,7 @@ def probar(nombre, cambios, puerto, driver):
                 inicio = time.time()
                 r = ejecutar()
                 if r is not None:
-                    resultado[herramienta] = {"casos": r, "segundos": round(time.time() - inicio, 1)}
+                    resultado[herramienta] = {"casos": normalizar(r), "segundos": round(time.time() - inicio, 1)}
         finally:
             servidor.terminate()
     fallos = {h: sum(not ok for ok in d["casos"].values()) for h, d in resultado.items()}
@@ -122,7 +137,7 @@ if __name__ == "__main__":
     finally:
         driver.quit()
     herramientas = list(base)
-    casos = list(next(iter(base.values()))["casos"])
+    casos = sorted(next(iter(base.values()))["casos"])
     detectados = {h: {c: [m for m, r in mutantes.items() if not r[h]["casos"][c]] for c in casos} for h in herramientas}
     resumen = {
         "herramientas": herramientas,
