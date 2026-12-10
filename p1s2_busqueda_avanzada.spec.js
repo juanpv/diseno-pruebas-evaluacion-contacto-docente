@@ -62,6 +62,17 @@ describe('Búsqueda binaria · pruebas basadas en propiedades', () => {
       return Number.isInteger(r) && r >= -1 && r < l.length;
     }));
   });
+  it('nunca lee posiciones fuera de la lista', () => {
+    fc.assert(fc.property(listaOrdenada, numero, (l, v) => {
+      const leidas = []; // índices que la función consulta
+      const vigilada = new Proxy(l, { get: (obj, prop) => { // Proxy: intercepta cada lectura lista[i]
+        if (/^-?\d+$/.test(String(prop))) leidas.push(Number(prop)); // solo anota los accesos por índice
+        return obj[prop];
+      } });
+      busquedaBinaria(vigilada, v);
+      return leidas.every((i) => i >= 0 && i < l.length); // todas las lecturas dentro de los límites
+    }));
+  });
   it('no modifica la lista que recibe', () => {
     fc.assert(fc.property(listaOrdenada, numero, (l, v) => {
       const copia = [...l]; // se guarda una copia antes de buscar
