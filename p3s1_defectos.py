@@ -82,7 +82,8 @@ def con_selenium_ide(url):
                   if SIDE_RUNNER_DIR else "npx selenium-side-runner")
         subprocess.run(f'{runner} -c "browserName=chrome goog:chromeOptions.args=[headless=new]" '
                        f'--base-url {url} -o "{salida}" "{os.path.abspath(SIDE)}"', cwd=SIDE_RUNNER_DIR or ".",
-                       shell=True, capture_output=True, text=True, encoding="utf-8", errors="replace")
+                       shell=True, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))  # en Windows, Chrome no escribe en esta consola
         datos = None
         for _ in range(240):                        # Jest escribe el JSON después de que el runner termina
             try:

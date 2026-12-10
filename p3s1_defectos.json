@@ -18,9 +18,9 @@
     "Selenium WebDriver": true
   },
   "segundos_ejecucion": {
-    "Selenium IDE": 15.9,
+    "Selenium IDE": 12.1,
     "Jasmine": 0.2,
-    "Selenium WebDriver": 2.1
+    "Selenium WebDriver": 1.9
   },
   "mutantes": {
     "M01": "IVA del 12 % en lugar del 15 %",

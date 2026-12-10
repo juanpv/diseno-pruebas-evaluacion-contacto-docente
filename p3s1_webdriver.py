@@ -2,10 +2,12 @@
 # Los mismos 6 casos de Selenium IDE, escritos en código con el patrón Page Object.
 # Ejecutar: python p3s1_webdriver.py   (BASE_URL permite probar una versión con defectos sembrados)
 import os
+import subprocess
 import sys
 
 from selenium import webdriver
 from selenium.common.exceptions import WebDriverException
+from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
 
@@ -61,7 +63,10 @@ def ejecutar(driver=None):
     if propio:
         opciones = webdriver.ChromeOptions()
         opciones.add_argument("--headless=new")
-        driver = webdriver.Chrome(options=opciones)   # Selenium Manager descarga el driver correcto
+        opciones.add_argument("--log-level=3")                       # sin los avisos internos de Chrome en la consola
+        opciones.add_experimental_option("excludeSwitches", ["enable-logging"])
+        driver = webdriver.Chrome(options=opciones,                   # Selenium Manager descarga el driver correcto
+                                  service=Service(log_output=subprocess.DEVNULL))
     resultados = {}
     try:
         for nombre, caso in CASOS.items():

@@ -45,7 +45,7 @@
       ],
       "defectos_unicos": 9,
       "rotos_por_cambio_ui": 6,
-      "segundos_ejecucion": 15.9,
+      "segundos_ejecucion": 12.1,
       "media_desarrollo_min": 1.58,
       "media_mantenimiento_min_mes": 3.26,
       "media_defectos": 3.17,
@@ -54,8 +54,8 @@
       "varianza_defectos": 2.167,
       "roi_6_meses": {
         "costo_usd": 16.91,
-        "beneficio_usd": 475.76,
-        "roi": 27.13
+        "beneficio_usd": 476.77,
+        "roi": 27.19
       }
     },
     "Jasmine": {
@@ -108,12 +108,12 @@
     },
     "Selenium WebDriver": {
       "desarrollo_min": [
-        15.25,
-        15.25,
-        15.25,
-        15.25,
-        18.25,
-        18.25
+        16.5,
+        16.5,
+        16.5,
+        16.5,
+        19.5,
+        19.5
       ],
       "mantenimiento_min_mes": [
         3.25,
@@ -132,31 +132,31 @@
         2
       ],
       "tamano": [
-        10.17,
-        10.17,
-        10.17,
-        10.17,
-        12.17,
-        12.17
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        13.0,
+        13.0
       ],
       "defectos_unicos": 9,
       "rotos_por_cambio_ui": 6,
-      "segundos_ejecucion": 2.1,
-      "media_desarrollo_min": 16.25,
+      "segundos_ejecucion": 1.9,
+      "media_desarrollo_min": 17.5,
       "media_mantenimiento_min_mes": 3.25,
       "media_defectos": 3.17,
       "varianza_desarrollo_min": 2.4,
       "varianza_mantenimiento_min_mes": 0.0,
       "varianza_defectos": 2.167,
       "roi_6_meses": {
-        "costo_usd": 28.6,
-        "beneficio_usd": 479.44,
-        "roi": 15.76
+        "costo_usd": 29.6,
+        "beneficio_usd": 479.49,
+        "roi": 15.2
       }
     }
   },
   "anova_desarrollo_min": {
-    "F": 424.698,
+    "F": 506.525,
     "p": 0.0,
     "significativo": true
   },
@@ -166,24 +166,24 @@
     "significativo": false
   },
   "pearson_desarrollo_defectos": {
-    "r": 0.089,
-    "p": 0.7266
+    "r": 0.094,
+    "p": 0.7106
   },
   "sensibilidad_roi": {
     "0.75": {
-      "Selenium IDE": 27.13,
+      "Selenium IDE": 27.19,
       "Jasmine": 188.07,
-      "Selenium WebDriver": 21.32
+      "Selenium WebDriver": 20.82
     },
     "1.5": {
-      "Selenium IDE": 27.13,
+      "Selenium IDE": 27.19,
       "Jasmine": 93.53,
-      "Selenium WebDriver": 15.76
+      "Selenium WebDriver": 15.2
     },
     "3.0": {
-      "Selenium IDE": 27.13,
+      "Selenium IDE": 27.19,
       "Jasmine": 46.22,
-      "Selenium WebDriver": 10.2
+      "Selenium WebDriver": 9.7
     }
   }
 }
