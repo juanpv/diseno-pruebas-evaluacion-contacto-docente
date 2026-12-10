@@ -1,0 +1,150 @@
+{
+  "herramientas": [
+    "Selenium IDE",
+    "Jasmine",
+    "Selenium WebDriver"
+  ],
+  "casos": [
+    "CP1",
+    "CP2",
+    "CP3",
+    "CP4",
+    "CP5",
+    "CP6"
+  ],
+  "base_pasa": {
+    "Selenium IDE": true,
+    "Jasmine": true,
+    "Selenium WebDriver": true
+  },
+  "segundos_ejecucion": {
+    "Selenium IDE": 13.1,
+    "Jasmine": 0.2,
+    "Selenium WebDriver": 1.9
+  },
+  "mutantes": {
+    "M01": "IVA del 12 % en lugar del 15 %",
+    "M02": "envío express de USD 7 en lugar de 8",
+    "M03": "cupón porcentaje del 15 % en lugar del 10 %",
+    "M04": "el cupón de envío gratis no anula el envío",
+    "M05": "falta el aviso «Cupón no aplicable»",
+    "M06": "acepta cantidad 0",
+    "M07": "total sin formato de 2 decimales en pantalla",
+    "M08": "trunca el total en lugar de redondear",
+    "M09": "la pantalla no muestra el mensaje",
+    "M10": "el cupón fijo no se limita al subtotal"
+  },
+  "detectados": {
+    "Selenium IDE": {
+      "CP1": [],
+      "CP2": [],
+      "CP3": [],
+      "CP4": [],
+      "CP5": [],
+      "CP6": []
+    },
+    "Jasmine": {
+      "CP1": [
+        "M01",
+        "M08"
+      ],
+      "CP2": [
+        "M01",
+        "M02",
+        "M03",
+        "M08"
+      ],
+      "CP3": [
+        "M01"
+      ],
+      "CP4": [
+        "M01",
+        "M04",
+        "M08"
+      ],
+      "CP5": [
+        "M01",
+        "M05",
+        "M08"
+      ],
+      "CP6": [
+        "M06"
+      ]
+    },
+    "Selenium WebDriver": {
+      "CP1": [
+        "M01",
+        "M07",
+        "M08"
+      ],
+      "CP2": [
+        "M01",
+        "M02",
+        "M03",
+        "M08"
+      ],
+      "CP3": [
+        "M01"
+      ],
+      "CP4": [
+        "M01",
+        "M04",
+        "M07",
+        "M08"
+      ],
+      "CP5": [
+        "M01",
+        "M05",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "CP6": [
+        "M06",
+        "M09"
+      ]
+    }
+  },
+  "detectados_total": {
+    "Selenium IDE": [],
+    "Jasmine": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M08"
+    ],
+    "Selenium WebDriver": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09"
+    ]
+  },
+  "rotos_por_cambio_ui": {
+    "Selenium IDE": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "Jasmine": [],
+    "Selenium WebDriver": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ]
+  }
+}
