@@ -39,7 +39,9 @@ def medir_selenium_ide():
     if any(not r["inicio"] or not r["fin"] for r in filas):
         raise SystemExit("Faltan horas en p3s1_tiempos_selenium_ide.csv")
     hora = lambda h: datetime.strptime(h.strip(), "%H:%M:%S" if h.count(":") == 2 else "%H:%M")
-    minutos = {r["caso"]: (hora(r["fin"]) - hora(r["inicio"])).total_seconds() / 60 for r in filas}
+    # grabación (medida con reloj) + preparación del caso y agregar/corregir verificaciones (estimadas por quien grabó)
+    extra = lambda r: float(r.get("preparacion_s") or 0) + float(r.get("verificaciones_s") or 0)
+    minutos = {r["caso"]: ((hora(r["fin"]) - hora(r["inicio"])).total_seconds() + extra(r)) / 60 for r in filas}
     proyecto = json.load(open("p3s1_selenium_ide.side", encoding="utf-8"))
     comandos, editar = {}, {}
     for prueba in proyecto["tests"]:
