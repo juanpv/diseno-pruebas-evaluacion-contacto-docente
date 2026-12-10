@@ -5,6 +5,7 @@ import os
 import sys
 
 from selenium import webdriver
+from selenium.common.exceptions import WebDriverException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
 
@@ -67,7 +68,7 @@ def ejecutar(driver=None):
             try:
                 caso(PaginaCheckout(driver).abrir())
                 resultados[nombre] = True
-            except AssertionError:
+            except (AssertionError, WebDriverException):   # un elemento que ya no existe también es una falla
                 resultados[nombre] = False
     finally:
         if propio:
