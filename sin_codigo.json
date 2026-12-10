@@ -1,0 +1,90 @@
+[
+  {
+    "descripcion": "valor en el medio",
+    "lista": "1 3 5 7 9",
+    "valor": "5",
+    "esperado": "2",
+    "obtenido": 2,
+    "ok": true
+  },
+  {
+    "descripcion": "no esta",
+    "lista": "1 3 5 7 9",
+    "valor": "4",
+    "esperado": "-1",
+    "obtenido": -1,
+    "ok": true
+  },
+  {
+    "descripcion": "primer elemento",
+    "lista": "1 3 5 7 9",
+    "valor": "1",
+    "esperado": "0",
+    "obtenido": 0,
+    "ok": true
+  },
+  {
+    "descripcion": "ultimo elemento",
+    "lista": "1 3 5 7 9",
+    "valor": "9",
+    "esperado": "4",
+    "obtenido": 4,
+    "ok": true
+  },
+  {
+    "descripcion": "menor que todos",
+    "lista": "1 3 5 7 9",
+    "valor": "0",
+    "esperado": "-1",
+    "obtenido": -1,
+    "ok": true
+  },
+  {
+    "descripcion": "mayor que todos",
+    "lista": "1 3 5 7 9",
+    "valor": "10",
+    "esperado": "-1",
+    "obtenido": -1,
+    "ok": true
+  },
+  {
+    "descripcion": "lista vacia",
+    "lista": "",
+    "valor": "3",
+    "esperado": "-1",
+    "obtenido": -1,
+    "ok": true
+  },
+  {
+    "descripcion": "un solo elemento que si esta",
+    "lista": "7",
+    "valor": "7",
+    "esperado": "0",
+    "obtenido": 0,
+    "ok": true
+  },
+  {
+    "descripcion": "un solo elemento que no esta",
+    "lista": "7",
+    "valor": "8",
+    "esperado": "-1",
+    "obtenido": -1,
+    "ok": true
+  },
+  {
+    "descripcion": "numeros negativos",
+    "lista": "-9 -4 -1 0 6",
+    "valor": "-4",
+    "esperado": "1",
+    "obtenido": 1,
+    "ok": true
+  },
+  {
+    "descripcion": "lista de dos elementos",
+    "lista": "2 4",
+    "valor": "4",
+    "esperado": "1",
+    "obtenido": 1,
+    "ok": true
+  }
+]

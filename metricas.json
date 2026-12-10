@@ -1,0 +1,382 @@
+{
+  "complejidad": [
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "caso ${i + 1}: espera ${esperado}",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "el espía registra la notificación del pedido",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "el espía como stub devuelve lo que le indicamos",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "el espía simula una falla del servicio de correo y la anota",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "genera 100 valores del tipo pedido",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "la misma semilla produce los mismos datos (reproducible)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "propiedad: el subtotal de cualquier pedido generado nunca es negativo",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "propiedad: el total redondeado tiene como máximo 2 decimales",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "sin indicar envío ni cupón se usa envío estándar y ningún cupón",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "propiedad: un cupón nunca hace que el total sea mayor que sin cupón",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "si devuelve una posición, en esa posición está el valor",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "devuelve -1 si y solo si el valor no está (oráculo: búsqueda lineal)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "encuentra cualquier elemento que sí está en la lista",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "el resultado siempre es un índice válido o -1",
+      "ciclomatica": 3
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "nunca lee posiciones fuera de la lista",
+      "ciclomatica": 4
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "no modifica la lista que recibe",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "acepta entradas válidas y respeta la postcondición en 1000 casos",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "rechaza una lista desordenada",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "rechaza algo que no es un arreglo",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "rechaza valores que no son números (NaN, texto)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "detecta una implementación que rompe la postcondición",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "encuentra el medio, los extremos y devuelve -1 fuera de rango",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s3_flaky_demo.spec.js",
+      "prueba": "agrega un producto al carrito",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s3_flaky_demo.spec.js",
+      "prueba": "un carrito nuevo está vacío",
+      "ciclomatica": 1
+    }
+  ],
+  "ejecucion": [
+    {
+      "prueba": "Búsqueda binaria · pruebas de contrato acepta entradas válidas y respeta la postcondición en 1000 casos",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 8,
+      "desviacion_ms": 6.8
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo propiedad: el subtotal de cualquier pedido generado nunca es negativo",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 1.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo propiedad: un cupón nunca hace que el total sea mayor que sin cupón",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 1.4,
+      "desviacion_ms": 0.8
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo propiedad: el total redondeado tiene como máximo 2 decimales",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 1.2,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades nunca lee posiciones fuera de la lista",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 1,
+      "desviacion_ms": 1.1
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo genera 100 valores del tipo pedido",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 1,
+      "desviacion_ms": 0.6
+    },
+    {
+      "prueba": "Demostración de prueba inestable (flaky) un carrito nuevo está vacío",
+      "inestable": true,
+      "fallas": "3/5",
+      "tiempo_ms": 0.8,
+      "desviacion_ms": 0.7
+    },
+    {
+      "prueba": "Búsqueda binaria · casos límite del Autónomo 1 encuentra el medio, los extremos y devuelve -1 fuera de rango",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.8,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades si devuelve una posición, en esa posición está el valor",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.8,
+      "desviacion_ms": 0.7
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades no modifica la lista que recibe",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.8,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades devuelve -1 si y solo si el valor no está (oráculo: búsqueda lineal)",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.6,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades encuentra cualquier elemento que sí está en la lista",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.6,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Framework híbrido · espía personalizado el espía como stub devuelve lo que le indicamos",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.6,
+      "desviacion_ms": 0.8
+    },
+    {
+      "prueba": "Demostración de prueba inestable (flaky) agrega un producto al carrito",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.8
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas de contrato detecta una implementación que rompe la postcondición",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas de contrato rechaza una lista desordenada",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas basadas en propiedades el resultado siempre es un índice válido o -1",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Integración automática · subtotal → IVA → redondeo caso 2: espera 57.5",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Integración automática · checkout con envío y cupón (Autónomo 2) caso 2: espera 59.75",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo sin indicar envío ni cupón se usa envío estándar y ningún cupón",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Framework híbrido · pruebas generadas por tipo la misma semilla produce los mismos datos (reproducible)",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.4,
+      "desviacion_ms": 0.5
+    },
+    {
+      "prueba": "Integración automática · subtotal → IVA → redondeo caso 1: espera 23",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.2,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Framework híbrido · espía personalizado el espía simula una falla del servicio de correo y la anota",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.2,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Framework híbrido · espía personalizado el espía registra la notificación del pedido",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0.2,
+      "desviacion_ms": 0.4
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas de contrato rechaza valores que no son números (NaN, texto)",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Búsqueda binaria · pruebas de contrato rechaza algo que no es un arreglo",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Integración automática · subtotal → IVA → redondeo caso 3: espera 71.27",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Integración automática · subtotal → IVA → redondeo caso 4: espera 0",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Integración automática · checkout con envío y cupón (Autónomo 2) caso 4: espera 57.5",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Integración automática · checkout con envío y cupón (Autónomo 2) caso 1: espera 60.5",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    },
+    {
+      "prueba": "Integración automática · checkout con envío y cupón (Autónomo 2) caso 3: espera 49.45",
+      "inestable": false,
+      "fallas": "0/5",
+      "tiempo_ms": 0,
+      "desviacion_ms": 0
+    }
+  ],
+  "cobertura_vs_defectos": [
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "cobertura_lineas": 100,
+      "cobertura_ramas": 98.46,
+      "mutantes": 32,
+      "detectados": 31,
+      "sobrevivientes": [
+        "StringLiteral L15: \"\""
+      ],
+      "deteccion_pct": 96.88
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "cobertura_lineas": 100,
+      "cobertura_ramas": 97.05,
+      "mutantes": 21,
+      "detectados": 20,
+      "sobrevivientes": [
+        "EqualityOperator L13: lista[medio] <= valor"
+      ],
+      "deteccion_pct": 95.24
+    },
+    {
+      "archivo": "web/checkout.js",
+      "cobertura_lineas": null,
+      "cobertura_ramas": null,
+      "mutantes": 46,
+      "detectados": 41,
+      "sobrevivientes": [
+        "ConditionalExpression L7: true",
+        "EqualityOperator L7: precio >= 0",
+        "ArithmeticOperator L8: precio / cantidad",
+        "StringLiteral L13: \"Stryker was here!\"",
+        "ConditionalExpression L15: true"
+      ],
+      "deteccion_pct": 89.13
+    }
+  ]
+}
